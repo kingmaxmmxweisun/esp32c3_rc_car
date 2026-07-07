@@ -1,0 +1,5 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+ESP32-C3-MINI-1-AT-V2.2.0.0/
